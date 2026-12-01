@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-11-27 20:33:39",
-  "total_score": 66.0,
+  "timestamp": "2026-12-01 00:48:56",
+  "total_score": 70.0,
   "alert": "⚡ 中高风险 — 密切关注",
   "alert_level": "warning",
   "indicators": [
@@ -30,16 +30,16 @@
         100,
         100,
         100,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
+        90,
         100,
         100,
         100,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
-        90,
         100,
         100,
         100,
@@ -57,14 +57,14 @@
         100,
         100
       ],
-      "raw_value": "回撤 60.3%",
+      "raw_value": "回撤 53.7%",
       "trend": "flat"
     },
     {
       "name": "Kospi-Nasdaq相关性",
-      "score": 40,
+      "score": 60,
       "weight": 0.2,
-      "weighted": 8.0,
+      "weighted": 12.0,
       "prev_score": 60,
       "history": [
         40,
@@ -81,7 +81,6 @@
         40,
         40,
         40,
-        40,
         60,
         60,
         60,
@@ -96,17 +95,18 @@
         60,
         60,
         40,
-        40
+        40,
+        60
       ],
-      "raw_value": "相关性 0.177 (分位 58%)",
-      "trend": "down"
+      "raw_value": "相关性 0.200 (分位 62%)",
+      "trend": "flat"
     },
     {
       "name": "AI股间相关性",
       "score": 40,
       "weight": 0.2,
       "weighted": 8.0,
-      "prev_score": 25,
+      "prev_score": 40,
       "history": [
         25,
         25,
@@ -132,15 +132,15 @@
         25,
         25,
         25,
-        25,
-        25,
+        40,
+        40,
         40,
         40,
         40,
         40
       ],
-      "raw_value": "均值 0.502 (分位 51%)",
-      "trend": "up"
+      "raw_value": "均值 0.508 (分位 52%)",
+      "trend": "flat"
     },
     {
       "name": "Shiller CAPE",
